@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.mainbox{
+    width: 300px;
+    height: 400px;
+    border: 2px solid;
+    margin: 50px auto;
+    border-radius: 25px 5px;
+    transition: 0.3s;
+    padding: 10px;
+}
+
+.mainbox:hover{
+    border-radius: 5px 25px;
+}
+
+.mainbox > h1{
+   width: fit-content;
+   margin: auto;
+   border: 2px solid;
+   padding: 3px 8px;
+   border-radius: 25px;
+   font-size: 18px;
+}
+
+.mainbox img{
+    width: 120px;
+    height: 120px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 50%;
+    border: 2px solid rgb(73, 113, 139);
+}
+
+.content-box{
+    width: 100%;
+    /* border: 2px solid; */
+    text-align: center;
+    font-size: 12px;
+    margin-top: 50px;
+    line-height: 30px;
+    /* padding-top: 50px; */
+}
